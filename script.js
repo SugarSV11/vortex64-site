@@ -343,8 +343,8 @@
         es: { status: 'Compilación para Linux seleccionada', hint: 'Elige tu plataforma. Descarga la <code>AppImage</code>, dale permiso de ejecución y ábrela: no hace falta instalar nada.' },
         en: { status: 'Linux build selected', hint: 'Choose your platform. Download the <code>AppImage</code>, make it executable and open it: nothing to install.' }
       },
-      download: 'https://github.com/SugarSV11/Vortex64/releases/download/v1.1.0/Vortex64-1.1.0-x86_64.AppImage',
-      file: 'Vortex64-1.1.0-x86_64.AppImage',
+      download: 'https://github.com/SugarSV11/Vortex64/releases/download/v1.1.1/Vortex64-1.1.1-x86_64.AppImage',
+      file: 'Vortex64-1.1.1-x86_64.AppImage',
       source: 'https://github.com/SugarSV11/Vortex64/archive/refs/heads/main.zip',
       repo: 'https://github.com/SugarSV11/Vortex64'
     }
