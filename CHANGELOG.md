@@ -4,6 +4,11 @@ Todos los cambios relevantes del sitio. Formato basado en [Keep a Changelog](htt
 
 ## [Sin publicar]
 
+## 2026-12-01
+
+### Cambiado
+- Descarga de Linux apunta a Vortex64 1.1.4 (antes 1.1.1).
+
 ### Añadido
 - Licencia GPL-3.0-or-later.
 - README en español e inglés y este CHANGELOG.
